@@ -16,8 +16,8 @@ These helpers allow working transparently with heterogeneous data structures whi
 
 ## 📚 Documentation
 
-Full project documentation is available at:
-👉 https://bcommebois.github.io/oihana-php-core/namespaces/oihana-core-accessors.html
+Full project documentation is available at: 
+- 👉 https://bcommebois.github.io/oihana-php-core/namespaces/oihana-core-accessors.html
 
 ## ✨ Functions
 
