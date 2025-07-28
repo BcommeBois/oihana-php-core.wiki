@@ -32,3 +32,48 @@ $data = ['user' => ['name' => 'Alice']];
 $name = getKeyValue($data, 'user.name'); // 'Alice'
 $age = getKeyValue($data, 'user.age', 30); // 30 (default)
 ```
+
+### `setKeyValue(array|object $document, string $key, mixed $value, string $separator = '.', ?bool $isArray = null): array|object`
+
+Set a value by key, creating intermediate arrays or objects if needed.
+
+**Example:**
+
+```php
+$data = [];
+$data = setKeyValue($data, 'user.name', 'Bob');
+/*
+$data : [ 'user' => [ 'name' => 'Bob' ] ]
+*/
+```
+
+### `deleteKeyValue(array|object $document, string $key, string $separator = '.', ?bool $isArray = null): array|object`
+
+Delete a key or property. Supports wildcards (* or foo.bar.*).
+
+**Example:**
+
+```php
+$data = ['user' => ['name' => 'Carol', 'age' => 25]];
+$data = deleteKeyValue($data, 'user.age');
+/*
+$data:
+[
+  'user' => 
+  [
+    'name' => 'Carol'
+  ]
+]
+*/
+```
+### `hasKeyValue(array|object $document, string $key, string $separator = '.', ?bool $isArray = null): bool`
+
+Check if a key exists, including nested paths.
+
+**Example:**
+
+```php
+$data = (object)['user' => (object)['email' => 'x@example.com']];
+$exists = hasKeyValue($data, 'user.email'); // true
+$missing = hasKeyValue($data, 'user.phone'); // false
+```
