@@ -1,8 +1,6 @@
 # Namespace oihana\core\accessors
 
-Helper functions for safely accessing and manipulating nested keys/properties  
-in arrays or objects, supporting dot notation (or custom separators) and  
-automatic path creation.
+Helper functions for safely accessing and manipulating nested keys/properties in arrays or objects, supporting dot notation (or custom separators) and automatic path creation.
 
 ## Overview
 
