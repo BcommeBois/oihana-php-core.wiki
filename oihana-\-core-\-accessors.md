@@ -20,7 +20,7 @@ These helpers allow working transparently with heterogeneous data structures whi
 
 ### getKeyValue()
 
-| `getKeyValue(array|object $document, string $key, mixed $default = null, string $separator = '.', ?bool $isArray = null): mixed`
+`getKeyValue(array|object $document, string $key, mixed $default = null, string $separator = '.', ?bool $isArray = null): mixed`
 
 Retrieve a value by key (supports nested paths).
 
@@ -35,7 +35,9 @@ $name = getKeyValue($data, 'user.name'); // 'Alice'
 $age = getKeyValue($data, 'user.age', 30); // 30 (default)
 ```
 
-### `setKeyValue(array|object $document, string $key, mixed $value, string $separator = '.', ?bool $isArray = null): array|object`
+### setKeyValue()
+
+`setKeyValue(array|object $document, string $key, mixed $value, string $separator = '.', ?bool $isArray = null): array|object`
 
 Set a value by key, creating intermediate arrays or objects if needed.
 
@@ -49,7 +51,9 @@ $data : [ 'user' => [ 'name' => 'Bob' ] ]
 */
 ```
 
-### `deleteKeyValue(array|object $document, string $key, string $separator = '.', ?bool $isArray = null): array|object`
+### deleteKeyValue()
+
+`deleteKeyValue(array|object $document, string $key, string $separator = '.', ?bool $isArray = null): array|object`
 
 Delete a key or property. Supports wildcards (* or foo.bar.*).
 
@@ -68,7 +72,9 @@ $data:
 ]
 */
 ```
-### `hasKeyValue(array|object $document, string $key, string $separator = '.', ?bool $isArray = null): bool`
+### hasKeyValue()
+
+`hasKeyValue(array|object $document, string $key, string $separator = '.', ?bool $isArray = null): bool`
 
 Check if a key exists, including nested paths.
 
