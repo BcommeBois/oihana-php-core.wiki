@@ -2,7 +2,7 @@
 
 Helper functions for safely accessing and manipulating nested keys/properties in arrays or objects, supporting dot notation (or custom separators) and automatic path creation.
 
-## Overview
+## 🧾 Overview
 
 The `oihana\core\accessors` namespace provides a set of utilities to **get**, **set**, **delete**, and **check** keys or properties on mixed nested data structures (arrays or objects), with support for:
 
@@ -14,7 +14,21 @@ The `oihana\core\accessors` namespace provides a set of utilities to **get**, **
 
 These helpers allow working transparently with heterogeneous data structures while avoiding common pitfalls of PHP dynamic typing and nested access.
 
-## Functions
+Unified access for both arrays and objects:
+- Read: getKeyValue()
+- Write: setKeyValue()
+- Delete: deleteKeyValue() (supports wildcards: *, foo.bar.*)
+- Exists: hasKeyValue()
+- Validation and traversal: assertDocumentKeyValid(), resolveReferencePath()
+
+Designed for safely accessing and modifying deep nested structures with dot notation support and automatic path creation.
+
+## 📚 Documentation
+
+Full project documentation is available at:
+👉 https://bcommebois.github.io/oihana-php-core/namespaces/oihana-core-accessors.html
+
+## ✨ Functions
 
 ### getKeyValue()
 
