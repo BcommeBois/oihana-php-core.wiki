@@ -14,6 +14,13 @@ The `oihana\core\accessors` namespace provides a set of utilities to **get**, **
 
 These helpers allow working transparently with heterogeneous data structures while avoiding common pitfalls of PHP dynamic typing and nested access.
 
+## 📚 Documentation
+
+Full project documentation is available at:
+👉 https://bcommebois.github.io/oihana-php-core/namespaces/oihana-core-accessors.html
+
+## ✨ Functions
+
 Unified access for both arrays and objects:
 - Read: getKeyValue()
 - Write: setKeyValue()
@@ -22,13 +29,6 @@ Unified access for both arrays and objects:
 - Validation and traversal: assertDocumentKeyValid(), resolveReferencePath()
 
 Designed for safely accessing and modifying deep nested structures with dot notation support and automatic path creation.
-
-## 📚 Documentation
-
-Full project documentation is available at:
-👉 https://bcommebois.github.io/oihana-php-core/namespaces/oihana-core-accessors.html
-
-## ✨ Functions
 
 ### getKeyValue()
 
