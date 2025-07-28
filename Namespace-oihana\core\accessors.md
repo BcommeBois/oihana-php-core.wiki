@@ -2,8 +2,6 @@ Helper functions for safely accessing and manipulating nested keys/properties
 in arrays or objects, supporting dot notation (or custom separators) and  
 automatic path creation.
 
----
-
 ## Overview
 
 The `oihana\core\accessors` namespace provides a set of utilities to **get**, **set**, **delete**, and **check** keys or properties on mixed nested data structures (arrays or objects), with support for:
@@ -15,8 +13,6 @@ The `oihana\core\accessors` namespace provides a set of utilities to **get**, **
 - Wildcard deletion (`*` and `foo.bar.*`)
 
 These helpers allow working transparently with heterogeneous data structures while avoiding common pitfalls of PHP dynamic typing and nested access.
-
----
 
 ## Functions
 
