@@ -18,7 +18,9 @@ These helpers allow working transparently with heterogeneous data structures whi
 
 ## Functions
 
-### `getKeyValue(array|object $document, string $key, mixed $default = null, string $separator = '.', ?bool $isArray = null): mixed`
+### getKeyValue()
+
+| `getKeyValue(array|object $document, string $key, mixed $default = null, string $separator = '.', ?bool $isArray = null): mixed`
 
 Retrieve a value by key (supports nested paths).
 
